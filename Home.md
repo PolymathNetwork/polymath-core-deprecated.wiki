@@ -69,6 +69,14 @@ Intro on smart contract infrastructure
   - approve()
   - allowance()
 
-
+- ITemaplate.sol
+  - addJurisdiction()
+  - addDivisionJurisdiction()
+  - addRoles()
+  - updateDetails()
+  - finalizeTemplate()
+  - checkTemplateRequirements()
+  - getTemplateDetails()
+  - getUsageDetails()
 
 
